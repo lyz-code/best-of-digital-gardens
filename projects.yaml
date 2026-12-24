@@ -668,7 +668,7 @@ projects:
     description: 'Personal digital garden on Stoicism, AI, org-mode, and book notes'
     category: english
   - name: See the Forest (Perrin Yong)
-    homepage: https://www.pystone.net/en/
+    homepage: https://perrinyong.com/en/
     labels: [programming, productivity]
     description: 'Bilingual digital garden and evolving synthesis notes on software engineering, CI/CD internals, AI agent harnesses, and systems thinking'
     category: english
